@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "deikin_flaps",
+      "kind": "app",
+      "version": "0.1.0",
+      "title": "Deikin · Flaps",
+      "description": "Informational test release for iDrive 7. Open the app to check that its screen loads. It sends no vehicle commands and does not report actual flap position.",
+      "texts": {
+        "ru": {
+          "title": "Deikin · Заслонки",
+          "description": "Информационный выпуск для проверки запуска на iDrive 7. Откройте приложение, чтобы проверить отображение экрана. Команды автомобилю не отправляются. Фактическое положение заслонок не отображается."
+        }
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "deikin_flaps@0.1.0.tgz",
+        "url": "deikin_flaps@0.1.0.tgz",
+        "size": 313741,
+        "sha256": "58d95aa3cc49e08a0fd9f3601fb1d9fced986fee17f664294c84e6354c0f8a77"
+      }
+    }
+  ]
+}
