@@ -4,7 +4,7 @@
     {
       "id": "deikin_flaps",
       "kind": "app",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "title": "Deikin · Flaps",
       "description": "Informational test release for iDrive 7. Open the app to check that its screen loads. It sends no vehicle commands and does not report actual flap position.",
       "texts": {
@@ -17,11 +17,13 @@
         "ID7"
       ],
       "artifact": {
-        "name": "deikin_flaps@0.1.0.tgz",
-        "url": "deikin_flaps@0.1.0.tgz",
-        "size": 313741,
-        "sha256": "58d95aa3cc49e08a0fd9f3601fb1d9fced986fee17f664294c84e6354c0f8a77"
-      }
+        "name": "deikin_flaps@0.1.1.tgz",
+        "url": "deikin_flaps@0.1.1.tgz",
+        "size": 313126,
+        "sha256": "0747563253ba4e84adf80796020943b6cae36e8a010ce23f4d71060002d2f1b7"
+      },
+      "icon": "deikin-icon-0.1.1.png",
+      "iconSha256": "11628acfa03a9e26c236a966ee19b498ae2bd9e6ceb51e4abb3393cf01498229"
     }
   ]
 }
